@@ -1,0 +1,113 @@
+
+/* seção de explicação da loja */
+.ConteudoContainer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: black;
+    border-radius: 20px;
+}
+.Conteudo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    justify-content: space-around;
+}
+.ConteudoImg{
+    width: 150%;
+    height: auto;
+    margin-left: 20px;
+    border-radius: 6000px;
+}
+
+/* seção de mecanicos */
+
+.ConteudoContainerMecanicos{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column; /* Stack title and images vertically */
+    justify-content: center; /* Center content vertically if needed */
+    align-items: center;     /* Center content horizontally */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: black;
+    border-radius: 20px;
+}
+.MecanicosTitulo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+.MecanicosImgContainer{
+    display: flex;
+    justify-content: center; /* Center images horizontally */
+    align-items: center;
+    margin-left: 0; /* Remove left margin */
+    height: 400px;
+    gap: 50px; /* Optional: space between images */
+}
+
+.MecanicosImg{
+    width: 200px; /* Set a fixed width */
+    height: 200px; /* Set a fixed height */
+    margin-left: 0; /* Remove left margin */
+    border-radius: 200px;
+    object-fit: cover; /* Make images fit nicely */
+}
+
+.MecanicosTextoExplicativo{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+/* seção de contato */
+
+
+.RodaPéContainer{
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    margin-top: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: center;     /* Center content vertically */
+}
+.RodaPéContainer{
+    width: 100%;
+    height: 120px;
+    background-color: black;
+    margin-top: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;      /* Stack text and icons vertically */
+    justify-content: center;     /* Center content vertically */
+    align-items: center;         /* Center content horizontally */
+    padding: 10px 0;             /* Optional: add vertical padding */
+}
+/* ...existing code... */
+.Rodape{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;          /* Space between text and icons */
+}
+
+.RodapeIcones{
+    width: 40px;                 /* Set a fixed width for icons */
+    height: 40px;                /* Set a fixed height for icons */
+    margin: 0 10px;              /* Space between icons */
+    object-fit: contain;         /* Make icons fit nicely */
+    cursor: pointer;             /* Change cursor on hover */
+}
